@@ -1,0 +1,1181 @@
+{
+  "space": {
+    "chip": {
+      "$type": "dimension",
+      "$value": "{base.space.4}"
+    },
+    "icon-label": {
+      "$type": "dimension",
+      "$value": "{base.space.8}"
+    },
+    "controls": {
+      "$type": "dimension",
+      "$value": "{base.space.12}"
+    },
+    "panel": {
+      "$type": "dimension",
+      "$value": "{base.space.16}"
+    },
+    "group": {
+      "$type": "dimension",
+      "$value": "{base.space.24}"
+    },
+    "section": {
+      "$type": "dimension",
+      "$value": "{base.space.40}"
+    },
+    "page": {
+      "$type": "dimension",
+      "$value": "{base.space.72}"
+    }
+  },
+  "radius": {
+    "key": {
+      "$type": "dimension",
+      "$value": "{base.radius.6}"
+    },
+    "control-s": {
+      "$type": "dimension",
+      "$value": "{base.radius.8}"
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": "{base.radius.10}"
+    },
+    "control-l": {
+      "$type": "dimension",
+      "$value": "{base.radius.12}"
+    },
+    "card": {
+      "$type": "dimension",
+      "$value": "{base.radius.20}"
+    },
+    "pill": {
+      "$type": "dimension",
+      "$value": "{base.radius.pill}"
+    }
+  },
+  "size": {
+    "height": {
+      "key": {
+        "$type": "dimension",
+        "$value": {
+          "value": 22,
+          "unit": "px"
+        }
+      },
+      "dense": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        }
+      },
+      "default": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        }
+      },
+      "field": {
+        "$type": "dimension",
+        "$value": {
+          "value": 36,
+          "unit": "px"
+        }
+      },
+      "touch": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        }
+      }
+    },
+    "target": {
+      "pointer": {
+        "$type": "dimension",
+        "$value": {
+          "value": 28,
+          "unit": "px"
+        }
+      },
+      "touch": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "type": {
+    "display-l": {
+      "pointer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 96,
+            "unit": "px"
+          },
+          "fontWeight": 300,
+          "letterSpacing": {
+            "value": -0.04,
+            "unit": "em"
+          },
+          "lineHeight": 0.9
+        }
+      },
+      "touch": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 96,
+            "unit": "px"
+          },
+          "fontWeight": 300,
+          "letterSpacing": {
+            "value": -0.04,
+            "unit": "em"
+          },
+          "lineHeight": 0.9
+        }
+      }
+    },
+    "display-m": {
+      "pointer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 56,
+            "unit": "px"
+          },
+          "fontWeight": 300,
+          "letterSpacing": {
+            "value": -0.04,
+            "unit": "em"
+          },
+          "lineHeight": 1.0
+        }
+      },
+      "touch": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 56,
+            "unit": "px"
+          },
+          "fontWeight": 300,
+          "letterSpacing": {
+            "value": -0.04,
+            "unit": "em"
+          },
+          "lineHeight": 1.0
+        }
+      }
+    },
+    "display-s": {
+      "pointer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 32,
+            "unit": "px"
+          },
+          "fontWeight": 300,
+          "letterSpacing": {
+            "value": -0.03,
+            "unit": "em"
+          },
+          "lineHeight": 1.05
+        }
+      },
+      "touch": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 32,
+            "unit": "px"
+          },
+          "fontWeight": 300,
+          "letterSpacing": {
+            "value": -0.03,
+            "unit": "em"
+          },
+          "lineHeight": 1.05
+        }
+      }
+    },
+    "section": {
+      "pointer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "fontWeight": 500,
+          "letterSpacing": {
+            "value": -0.02,
+            "unit": "em"
+          },
+          "lineHeight": 1.25
+        }
+      },
+      "touch": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 22,
+            "unit": "px"
+          },
+          "fontWeight": 500,
+          "letterSpacing": {
+            "value": -0.02,
+            "unit": "em"
+          },
+          "lineHeight": 1.25
+        }
+      }
+    },
+    "title": {
+      "pointer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          },
+          "fontWeight": 500,
+          "letterSpacing": {
+            "value": -0.01,
+            "unit": "em"
+          },
+          "lineHeight": 1.35
+        }
+      },
+      "touch": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontWeight": 500,
+          "letterSpacing": {
+            "value": -0.01,
+            "unit": "em"
+          },
+          "lineHeight": 1.35
+        }
+      }
+    },
+    "body": {
+      "pointer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 13,
+            "unit": "px"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "em"
+          },
+          "lineHeight": 1.5
+        }
+      },
+      "touch": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 15,
+            "unit": "px"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "em"
+          },
+          "lineHeight": 1.5
+        }
+      }
+    },
+    "caption": {
+      "pointer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "em"
+          },
+          "lineHeight": 1.45
+        }
+      },
+      "touch": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.sans}",
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0,
+            "unit": "em"
+          },
+          "lineHeight": 1.45
+        }
+      }
+    },
+    "label": {
+      "pointer": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.mono}",
+          "fontSize": {
+            "value": 11,
+            "unit": "px"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0.08,
+            "unit": "em"
+          },
+          "lineHeight": 1.4
+        }
+      },
+      "touch": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{base.font.mono}",
+          "fontSize": {
+            "value": 11,
+            "unit": "px"
+          },
+          "fontWeight": 400,
+          "letterSpacing": {
+            "value": 0.08,
+            "unit": "em"
+          },
+          "lineHeight": 1.4
+        }
+      }
+    }
+  },
+  "elevation": {
+    "none": {
+      "$type": "shadow",
+      "$value": []
+    },
+    "raised": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6471,
+              0.6471,
+              0.6471
+            ],
+            "hex": "#A5A5A5",
+            "alpha": 0.1
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 1,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.04
+          },
+          "offsetX": {
+            "value": -9,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 9,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 9,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -0.5,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.08
+          },
+          "offsetX": {
+            "value": -18,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 18,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 18,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -1.5,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.16
+          },
+          "offsetX": {
+            "value": -37,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 37,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 37,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -3,
+            "unit": "px"
+          }
+        }
+      ]
+    },
+    "floating": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6471,
+              0.6471,
+              0.6471
+            ],
+            "hex": "#A5A5A5",
+            "alpha": 0.12
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 1,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.04
+          },
+          "offsetX": {
+            "value": -9,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 9,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 9,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -0.5,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.08
+          },
+          "offsetX": {
+            "value": -18,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 18,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 18,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -1.5,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.16
+          },
+          "offsetX": {
+            "value": -37,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 37,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 37,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -3,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.24
+          },
+          "offsetX": {
+            "value": -75,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 75,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 75,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -6,
+            "unit": "px"
+          }
+        }
+      ]
+    },
+    "overlay": {
+      "$type": "shadow",
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6471,
+              0.6471,
+              0.6471
+            ],
+            "hex": "#A5A5A5",
+            "alpha": 0.12
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 1,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.04
+          },
+          "offsetX": {
+            "value": -9,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 9,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 9,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -0.5,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.08
+          },
+          "offsetX": {
+            "value": -18,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 18,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 18,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -1.5,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.16
+          },
+          "offsetX": {
+            "value": -37,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 37,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 37,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -3,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.24
+          },
+          "offsetX": {
+            "value": -75,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 75,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 75,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -6,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "hex": "#000000",
+            "alpha": 0.48
+          },
+          "offsetX": {
+            "value": -150,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 150,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 150,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -12,
+            "unit": "px"
+          }
+        }
+      ]
+    }
+  },
+  "layer": {
+    "base": {
+      "$type": "number",
+      "$value": 0
+    },
+    "raised": {
+      "$type": "number",
+      "$value": 10
+    },
+    "sticky": {
+      "$type": "number",
+      "$value": 100
+    },
+    "popover": {
+      "$type": "number",
+      "$value": 1000
+    },
+    "toast": {
+      "$type": "number",
+      "$value": 2000
+    },
+    "modal": {
+      "$type": "number",
+      "$value": 3000
+    },
+    "osd": {
+      "$type": "number",
+      "$value": 4000
+    },
+    "overlay": {
+      "$type": "number",
+      "$value": 5000
+    }
+  },
+  "duration": {
+    "morph": {
+      "$type": "duration",
+      "$value": "{base.duration.330}"
+    },
+    "content-delay": {
+      "$type": "duration",
+      "$value": "{base.duration.120}"
+    },
+    "content-fade": {
+      "$type": "duration",
+      "$value": "{base.duration.200}"
+    },
+    "hold": {
+      "$type": "duration",
+      "$value": "{base.duration.1820}"
+    },
+    "armed": {
+      "$type": "duration",
+      "$value": "{base.duration.3000}"
+    },
+    "undo": {
+      "$type": "duration",
+      "$value": "{base.duration.5000}"
+    }
+  },
+  "easing": {
+    "default": {
+      "$type": "cubicBezier",
+      "$value": "{base.easing.gear}"
+    }
+  },
+  "sound": {
+    "arrive": {
+      "$type": "string",
+      "$value": "sounds/arrive.ogg",
+      "$description": "Follows: Blue edge, notification. Light: signal.ask.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "sine",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              90,
+              440,
+              0
+            ],
+            [
+              130,
+              140,
+              587,
+              0
+            ]
+          ],
+          "light": "{signal.ask}"
+        }
+      }
+    },
+    "critical": {
+      "$type": "string",
+      "$value": "sounds/critical.ogg",
+      "$description": "Follows: Red flag. Light: signal.critical.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "triangle",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              90,
+              330,
+              0
+            ],
+            [
+              150,
+              90,
+              330,
+              0
+            ],
+            [
+              300,
+              90,
+              330,
+              0
+            ]
+          ],
+          "light": "{signal.critical}"
+        }
+      }
+    },
+    "finished": {
+      "$type": "string",
+      "$value": "sounds/finished.ogg",
+      "$description": "Follows: Chequer. Light: text.primary.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "sine",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              80,
+              392,
+              0
+            ],
+            [
+              110,
+              80,
+              494,
+              0
+            ],
+            [
+              220,
+              160,
+              587,
+              0
+            ]
+          ],
+          "light": "{text.primary}"
+        }
+      }
+    },
+    "unlock": {
+      "$type": "string",
+      "$value": "sounds/unlock.ogg",
+      "$description": "Follows: Five lights. Light: signal.critical.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "sine",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              25,
+              520,
+              0
+            ],
+            [
+              200,
+              25,
+              520,
+              0
+            ],
+            [
+              400,
+              25,
+              520,
+              0
+            ],
+            [
+              600,
+              25,
+              520,
+              0
+            ],
+            [
+              800,
+              25,
+              520,
+              0
+            ]
+          ],
+          "light": "{signal.critical}"
+        }
+      }
+    },
+    "plug-in": {
+      "$type": "string",
+      "$value": "sounds/plug-in.ogg",
+      "$description": "Follows: Three sectors. Light: signal.ok.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "sine",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              70,
+              294,
+              0
+            ],
+            [
+              300,
+              70,
+              370,
+              0
+            ],
+            [
+              600,
+              70,
+              440,
+              0
+            ]
+          ],
+          "light": "{signal.ok}"
+        }
+      }
+    },
+    "volume-step": {
+      "$type": "string",
+      "$value": "sounds/volume-step.ogg",
+      "$description": "Follows: Sector bar. Light: text.tertiary.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "sine",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              20,
+              440,
+              0
+            ]
+          ],
+          "light": "{text.tertiary}"
+        }
+      }
+    },
+    "volume-max": {
+      "$type": "string",
+      "$value": "sounds/volume-max.ogg",
+      "$description": "Follows: Sector bar at max. Light: text.tertiary.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "sine",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              20,
+              392,
+              0
+            ],
+            [
+              70,
+              20,
+              392,
+              0
+            ]
+          ],
+          "light": "{text.tertiary}"
+        }
+      }
+    },
+    "test": {
+      "$type": "string",
+      "$value": "sounds/test.ogg",
+      "$description": "Follows: L and R points. Light: text.tertiary.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "sine",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              120,
+              523,
+              -1
+            ],
+            [
+              200,
+              120,
+              392,
+              1
+            ]
+          ],
+          "light": "{text.tertiary}"
+        }
+      }
+    },
+    "arm-reset": {
+      "$type": "string",
+      "$value": "sounds/arm-reset.ogg",
+      "$description": "Follows: Hold-to pattern, armed. Light: signal.caution.",
+      "$extensions": {
+        "livery.synth": {
+          "wave": "triangle",
+          "sub-octave": 0.3,
+          "lowpass": "3 x pitch, max 2200 Hz",
+          "attack-ms": 12,
+          "loudness": "-24 LUFS",
+          "notes": [
+            [
+              0,
+              60,
+              262,
+              0
+            ]
+          ],
+          "light": "{signal.caution}"
+        }
+      }
+    }
+  }
+}

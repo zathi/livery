@@ -1,0 +1,62 @@
+{
+  "button": {
+    "primary": {
+      "bg": {
+        "$type": "color",
+        "$value": "{bg.inverse}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{text.inverse}"
+      }
+    },
+    "secondary": {
+      "bg": {
+        "$type": "color",
+        "$value": "{bg.control}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{text.primary}"
+      }
+    }
+  },
+  "key": {
+    "bg": {
+      "$type": "color",
+      "$value": "{bg.control}"
+    },
+    "inverse-bg": {
+      "$type": "color",
+      "$value": "{base.color.chalk-shade}",
+      "$description": "Keycap inside the primary button."
+    }
+  },
+  "danger": {
+    "fill": {
+      "$type": "color",
+      "$value": "{base.color.red-ember}",
+      "$description": "Grows while you hold to confirm, over bg.danger."
+    }
+  },
+  "focus": {
+    "ring": {
+      "$type": "color",
+      "$value": "{signal.select}"
+    }
+  },
+  "data": {
+    "1": {
+      "$type": "color",
+      "$value": "{base.color.chalk}"
+    },
+    "2": {
+      "$type": "color",
+      "$value": "{base.color.muted}"
+    },
+    "3": {
+      "$type": "color",
+      "$value": "{base.color.slate}"
+    }
+  }
+}
