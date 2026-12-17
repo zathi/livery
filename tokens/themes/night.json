@@ -1,0 +1,115 @@
+{
+  "bg": {
+    "ground": {
+      "$type": "color",
+      "$value": "{base.color.night-ground}"
+    },
+    "float": {
+      "$type": "color",
+      "$value": "{base.color.ink}"
+    },
+    "panel": {
+      "$type": "color",
+      "$value": "{base.color.night-panel}"
+    },
+    "group": {
+      "$type": "color",
+      "$value": "{base.color.night-group}"
+    },
+    "control": {
+      "$type": "color",
+      "$value": "{base.color.night-control}"
+    },
+    "hover": {
+      "$type": "color",
+      "$value": "{base.color.night-hover}"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{base.color.night-inverse}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{base.color.red-deep}"
+    }
+  },
+  "text": {
+    "primary": {
+      "$type": "color",
+      "$value": "{base.color.night-inverse}"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "{base.color.night-body}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{base.color.night-secondary}"
+    },
+    "tertiary": {
+      "$type": "color",
+      "$value": "{base.color.night-tertiary}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{base.color.night-disabled}"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{base.color.night-ground}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{base.color.night-text-danger}"
+    }
+  },
+  "line": {
+    "subtle": {
+      "$type": "color",
+      "$value": "{base.color.night-line-subtle}"
+    },
+    "default": {
+      "$type": "color",
+      "$value": "{base.color.night-line}"
+    },
+    "hairline": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.851,
+          0.8039,
+          0.7059
+        ],
+        "hex": "#D9CDB4",
+        "alpha": 0.1
+      }
+    }
+  },
+  "signal": {
+    "critical": {
+      "$type": "color",
+      "$value": "{base.color.night-critical}"
+    },
+    "caution": {
+      "$type": "color",
+      "$value": "{base.color.night-caution}"
+    },
+    "ok": {
+      "$type": "color",
+      "$value": "{base.color.night-ok}"
+    },
+    "ask": {
+      "$type": "color",
+      "$value": "{base.color.night-ask}"
+    },
+    "select": {
+      "$type": "color",
+      "$value": "{base.color.night-select}"
+    },
+    "night": {
+      "$type": "color",
+      "$value": "{base.color.amber}"
+    }
+  }
+}

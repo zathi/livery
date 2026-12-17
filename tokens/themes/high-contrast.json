@@ -1,0 +1,106 @@
+{
+  "bg": {
+    "ground": {
+      "$type": "color",
+      "$value": "{base.color.ink}"
+    },
+    "float": {
+      "$type": "color",
+      "$value": "{base.color.ink}"
+    },
+    "panel": {
+      "$type": "color",
+      "$value": "{base.color.ink}"
+    },
+    "group": {
+      "$type": "color",
+      "$value": "{base.color.asphalt}"
+    },
+    "control": {
+      "$type": "color",
+      "$value": "{base.color.carbon}"
+    },
+    "hover": {
+      "$type": "color",
+      "$value": "{base.color.line}"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{base.color.white}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-danger}"
+    }
+  },
+  "text": {
+    "primary": {
+      "$type": "color",
+      "$value": "{base.color.white}"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-body}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{base.color.chalk-shade}"
+    },
+    "tertiary": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-tertiary}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{base.color.smoke}"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{base.color.ink}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-text-danger}"
+    }
+  },
+  "line": {
+    "subtle": {
+      "$type": "color",
+      "$value": "{base.color.slate}"
+    },
+    "default": {
+      "$type": "color",
+      "$value": "{base.color.smoke}"
+    },
+    "hairline": {
+      "$type": "color",
+      "$value": "{base.color.smoke}"
+    }
+  },
+  "signal": {
+    "critical": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-critical}"
+    },
+    "caution": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-caution}"
+    },
+    "ok": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-ok}"
+    },
+    "ask": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-ask}"
+    },
+    "select": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-select}"
+    },
+    "night": {
+      "$type": "color",
+      "$value": "{base.color.high-contrast-night}"
+    }
+  }
+}
